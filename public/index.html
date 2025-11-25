@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Chat App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Simple Chat App</h1>
+        
+        <!-- Username Display -->
+        <div class="username-section">
+            <span>Welcome, <strong id="username-display"></strong>!</span>
+        </div>
+
+        <!-- Room Creation Section -->
+        <div class="room-creation">
+            <h2>Create New Room</h2>
+            <input type="text" id="room-name-input" placeholder="Enter room name" />
+            <button id="create-room-btn">Create Room</button>
+        </div>
+
+        <!-- Room List Section -->
+        <div class="room-list">
+            <h2>Available Rooms</h2>
+            <div id="rooms-container">
+                <p>No rooms available. Create one above!</p>
+            </div>
+        </div>
+
+        <!-- Chat Section -->
+        <div class="chat-section" id="chat-section" style="display: none;">
+            <h2>Chat Room: <span id="current-room-name"></span></h2>
+            <button id="leave-room-btn">Leave Room</button>
+            
+            <div class="chat-messages" id="chat-messages">
+                <!-- Messages will appear here -->
+            </div>
+            
+            <div class="message-input">
+                <input type="text" id="message-input" placeholder="Type your message..." />
+                <button id="send-message-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
